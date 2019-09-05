@@ -1,6 +1,6 @@
 [Chicago Laser resurfacing](https://progressiveskincare.com/fractional-laser-resurfacing-chicago/) is used to boost the appearance of cosmetic flaws, such as wrinkles, acne scars, and aging and sun-damaged skin. The fresh skin cells replace the undesired skin cells and wrinkles disappear in a puff of mist. One of the laser’s most significant benefits of skin resurfacing is that the procedure is relatively bloodless. The treatment also offers more control in the depth of penetration if skin surface, allowing an increased degree of precision and safety in treating delicate areas.
 
-                                           ![Chicago laser resurfacing](https://progressiveskincare.com/wp-content/uploads/2018/08/Chicago-Fractional-Laser-Resurfacing.jpg)
+![Chicago-Fractional-Laser-Resurfacing](https://progressiveskincare.com/wp-content/uploads/2018/08/Chicago-Fractional-Laser-Resurfacing.jpg)
 
 ## What can Chicago laser resurface treat?
 
